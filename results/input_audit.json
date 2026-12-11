@@ -1,0 +1,77 @@
+{
+  "files": {
+    "archive.zip": {
+      "bytes": 166472808,
+      "sha256": "4890ecccfdbd6b7ec0e57af6012cae2e960ba74c10702f5957be365469acc7a4"
+    },
+    "bls_oews_state.xlsx": {
+      "bytes": 7720116,
+      "sha256": "904b7d452be92d354a8edae8d81a1883aba5a95b0f1535c3a426907644804650"
+    },
+    "postings.csv": {
+      "bytes": 516843769,
+      "sha256": "de33f27c8d1b226014e0cede003404e9b0acb66db718671fda9b3e3538eca6ea"
+    },
+    "job_industries.csv": {
+      "bytes": 2506014,
+      "sha256": "5ed3e44b863fcdeb7defa10f069e269e60c3a171b4f4940a7cd6ddbc3b2e482d"
+    },
+    "industries.csv": {
+      "bytes": 12734,
+      "sha256": "4efdb86cc87a2bb380eb6c3eed95879b287ffc22863a9c1be633a49c0552ecd4"
+    }
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "openpyxl": "3.1.5"
+  },
+  "python": "3.12.16",
+  "sqlite": "3.53.1",
+  "raw": 123849,
+  "unique_ids": 123849,
+  "raw_disclosed": 36073,
+  "retained": 104206,
+  "retained_disclosed": 32448,
+  "retained_reasons": {
+    "no salary field": 71758,
+    "usable": 31975,
+    "annual midpoint outside bounds": 445,
+    "nonpositive endpoint": 14,
+    "non-USD": 14
+  },
+  "reversed_endpoints_retained": 0,
+  "unknown_currency_disclosed_retained": 0,
+  "state_parsed": 87465,
+  "oe_ws_rows": 37609,
+  "detailed_rows": 36367,
+  "detailed_median_markers": {
+    "*": 551,
+    "#": 525
+  },
+  "bls_attrition": {
+    "usable": 31975,
+    "usable with SOC": 4454,
+    "score at least 85": 3944,
+    "state parsed": 3229,
+    "OEWS state median": 3190
+  },
+  "foreign_key_violations": 0,
+  "dates": {
+    "original_listed_time": {
+      "2024-04": 122015,
+      "2024-03": 1815,
+      "2024-02": 9,
+      "2024-01": 7,
+      "2023-12": 3
+    },
+    "listed_time": {
+      "2024-04": 123848,
+      "2024-03": 1
+    }
+  }
+}

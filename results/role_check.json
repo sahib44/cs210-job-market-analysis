@@ -1,0 +1,19 @@
+{
+  "title_description": {
+    "silhouette": 0.09436540828332614,
+    "title_ari": 0.432457085548822,
+    "title_ari_n": 5900,
+    "assigned": 104206,
+    "fit_n": 20000,
+    "k": 60
+  },
+  "description": {
+    "silhouette": 0.08644903454147729,
+    "title_ari": 0.40846795221467364,
+    "title_ari_n": 5900,
+    "assigned": 104206,
+    "fit_n": 20000,
+    "k": 60
+  },
+  "paired_assignment_ari": 0.6050759298817893
+}

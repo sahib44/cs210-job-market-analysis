@@ -1,0 +1,11 @@
+{
+  "q_skill_salary_premium.csv": "89af58e4df1f9061984e328fb997088e1f6216649a17deb3eadfcebbd19c1c0a",
+  "q_top_skills_by_cluster.csv": "14d84a6e0e863a262a4aa9a86fb288f9ac10187dea854de21f983e64906e199b",
+  "q_top_skills_overall.csv": "20b7921413454d1622b861aec0fa10ac29a4c73e021f3c9ef96999355c2031d7",
+  "q_monthly_postings_growth.csv": "f5664cd3054baf28032bf547a9d2862407c82577a15c2f47774166edee383e4c",
+  "q_top_skills_by_industry.csv": "76241b41ee7267ebf5c7693471a6cdbe71ea3bb425d739e640a43c9bd28bdecd",
+  "q_company_salary_rank.csv": "d3c377381d65ea5bea1ba5f6ecc116d2855c95b279b054f2fe98a01d90e6a576",
+  "q_top_skills_by_state.csv": "83a31dfed7023c8f3700764b7bbd368193aa95bd1b1fe63013c26a98bcbef9ae",
+  "q_salary_disclosure_by_state.csv": "55030c6eef4438ef9a012865ebcfef36377209d928c169ad0f31e9935a0904cf",
+  "holdout_actuals": "c034dafacccec912c15427bcb0dc1543a7466edf524c6cba6509700ec4dede40"
+}

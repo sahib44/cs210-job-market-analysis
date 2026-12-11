@@ -1,0 +1,74 @@
+{
+  "seed": 2026,
+  "companies_train": 8114,
+  "companies_test": 2031,
+  "train_n": 25175,
+  "test_n": 6779,
+  "company_overlap": 0,
+  "cross_company_duplicate_train_rows_purged": 21,
+  "cv_validation_rows": [
+    8392,
+    8392,
+    8391
+  ],
+  "leak_scan": {
+    "title_flagged_before": 965,
+    "title_flagged_after": 0,
+    "description_flagged_before": 15929,
+    "description_flagged_after": 0
+  },
+  "selection": [
+    {
+      "model": "baseline",
+      "features": "none",
+      "fold_mae": [
+        43381.55360007901,
+        43383.587524047674,
+        44659.63574198394
+      ],
+      "mean_mae": 43808.258955370206
+    },
+    {
+      "model": "ridge",
+      "features": "structured",
+      "fold_mae": [
+        31660.47748299716,
+        32266.044222776753,
+        31860.175214491795
+      ],
+      "mean_mae": 31928.898973421903
+    },
+    {
+      "model": "ridge",
+      "features": "text",
+      "fold_mae": [
+        24886.757673326243,
+        25080.26867750766,
+        24828.79658757216
+      ],
+      "mean_mae": 24931.94097946869
+    },
+    {
+      "model": "ridge",
+      "features": "both",
+      "fold_mae": [
+        24028.120760574646,
+        24352.368885227464,
+        24038.295510837568
+      ],
+      "mean_mae": 24139.595052213223
+    }
+  ],
+  "winner": "both",
+  "holdout": {
+    "MAE": 24494.1110191975,
+    "RMSE": 47794.08151059144,
+    "R2": 0.45959202607896843
+  },
+  "baseline": {
+    "MAE": 43949.48959959621,
+    "RMSE": 65018.60625573422,
+    "R2": -0.0001124188255532399
+  },
+  "absolute_error_median": 14859.5961560461
+}

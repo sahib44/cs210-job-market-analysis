@@ -1,0 +1,11 @@
+{
+  "n": 690,
+  "holdout_n": 6779,
+  "n_soc_state_cells": 463,
+  "median_predicted_to_bls_ratio": 0.9298095546675121,
+  "median_advertised_to_bls_ratio": 0.9377369881056917,
+  "prediction_vs_bls_spearman": 0.6584725046562832,
+  "actual_vs_bls_spearman": 0.6471223342669356,
+  "mae_model_vs_advertised": 19788.17838567863,
+  "mae_bls_vs_advertised": 24890.716210144925
+}
